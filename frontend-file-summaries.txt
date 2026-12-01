@@ -1,0 +1,11 @@
+{
+  "frontend/src/App.tsx": "Main application component with centered flex layout, orchestrating the Citadel landing page with sticky header, vertically and horizontally centered portal grid, footer, and modal state management.",
+  "frontend/src/components/Header.tsx": "Sticky full-width header component displaying \"The Citadel: An NFT Forge / Each NFT a coded artifact of purpose and sacrifice\" with glowing shield icon and Internet Identity login/logout functionality with enhanced shadow effects.",
+  "frontend/src/components/IntroductoryBanner.tsx": "Informational banner displaying the three-category Gulag NFT structure with visual icons and descriptions for Mission, Participation, and Reward NFTs.",
+  "frontend/src/components/PortalGrid.tsx": "Fully responsive centered grid layout displaying 4 portal cards in a 2x2 configuration (Freedom Ledger, Echo Chamber, Forge, and Archive of Liberation) with equal spacing and fortress-themed styling.",
+  "frontend/src/components/PortalCard.tsx": "Interactive fortress-themed portal card with dark-steel aesthetic, glowing metallic hover effects, gradient backgrounds, and clickable entire card surface for better UX.",
+  "frontend/src/components/DevelopmentModal.tsx": "Modal dialog displaying \"Waiting for future development\" message with fortress-themed dark aesthetic when any portal is clicked.",
+  "frontend/src/components/Footer.tsx": "Footer component with copyright notice and caffeine.ai attribution featuring an animated heart icon.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for backend interactions, currently implementing whoami query for identity verification.",
+  "frontend/src/index.css": "Global styles with OKLCH color system defining fortress-inspired dark-steel theme with warm metallic tones and glowing accent colors for The Citadel."
+}
